@@ -1,0 +1,24 @@
+Atelier "Sketch variations" model package (sd15-controlnet, version 1)
+
+This package contains Core ML conversions of the following models. Use of the
+models and of their output is subject to the CreativeML Open RAIL-M licence
+(LICENSE-CreativeML-OpenRAIL-M.txt), including the use restrictions in its
+Attachment A, which you must follow.
+
+- Stable Diffusion v1.5 (Robin Rombach, Patrick Esser et al.), CreativeML Open RAIL-M.
+  Source: https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5
+  revision 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+  - ControlledUnet.mlmodelc: UNet with ControlNet inputs, converted with
+    apple/ml-stable-diffusion (commit ea2805dc1945be20561c77e5f6d1d9a5a637cda2),
+    SPLIT_EINSUM_V2 attention, 6-bit palettized, iOS 17.
+  - TextEncoder.mlmodelc, VAEDecoder.mlmodelc, SafetyChecker.mlmodelc,
+    vocab.json, merges.txt: from
+    https://huggingface.co/apple/coreml-stable-diffusion-v1-5-palettized
+    (split_einsum_v2/compiled), revision 04a6a0bdd66fb8da470c14e56d762343ef579d88.
+    The safety checker is the CompVis Stable Diffusion safety checker shipped
+    with Stable Diffusion v1.5.
+- ControlNet v1.1 line art (Lvmin Zhang), licence "openrail".
+  Source: https://huggingface.co/lllyasviel/control_v11p_sd15_lineart
+  revision 8a158f547e031c5b8fbca19ead09a74767ff4db0
+  - controlnet/LineArt.mlmodelc: converted with apple/ml-stable-diffusion
+    (same commit), SPLIT_EINSUM_V2, 6-bit palettized, iOS 17.
