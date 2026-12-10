@@ -1,5 +1,3 @@
----
-
 # Atelier sketch variations (Stable Diffusion 1.5 + ControlNet line art, Core ML)
 
 This repository mirrors (in its Releases) the model package also published at https://huggingface.co/taipham1803/atelier-sd15-controlnet. It hosts the on-device model package used by the **Variations** feature of
